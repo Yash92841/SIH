@@ -1,0 +1,22 @@
+Steps to Run the Project:
+Collect Data:
+
+Run collect_data.py to collect hand gestures.
+Press 's' to save the current gesture, then input the label (e.g., "hello", "thank_you").
+This will save the hand landmarks along with the ISL label in isl_data.csv.
+bash
+Copy code
+python scripts/collect_data.py
+Train the Model:
+
+Run train_model.py to train the model on the collected dataset.
+The trained model will be saved as isl_gesture_classifier.pkl.
+bash
+Copy code
+python scripts/train_model.py
+Real-Time Gesture Detection:
+
+Run detect_gesture.py to detect ISL gestures in real-time using the webcam.
+bash
+Copy code
+python scripts/detect_gesture.py
